@@ -1,4 +1,4 @@
-import defs_110
+import defs
 
 pergunta = float(input("Digite o valor(R$): "))
-defs_110.resumo(pergunta, 20, 12)
+defs.resumo(pergunta, 20, 12)

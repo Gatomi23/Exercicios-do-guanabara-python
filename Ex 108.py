@@ -1,5 +1,5 @@
-import defs_108
+import defs
 numero = float(input("Digite o preço: "))
-print(f"A metade de {defs_108.moeda(numero)} é {defs_108.moeda(defs_108.metade(numero))}")
-print(f"O dobro de {defs_108.moeda(numero)} é {defs_108.moeda(defs_108.dobro(numero))}")
-print(f"Aumentado 10%, temos {defs_108.moeda(defs_108.dez(numero))}")
+print(f"A metade de {defs.moeda(numero)} é {defs.metade(numero, True)}")
+print(f"O dobro de {defs.moeda(numero)} é {(defs.dobro(numero, True))}")
+print(f"Aumentado 10%, temos {defs.aumentado(numero, 10, True)}")
